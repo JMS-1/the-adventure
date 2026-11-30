@@ -20,10 +20,12 @@
     oxc-parser "^0.121.0"
     tinyglobby "^0.2.14"
 
-"@analogjs/vitest-angular@^2.9.8":
-  version "2.9.8"
-  resolved "https://registry.yarnpkg.com/@analogjs/vitest-angular/-/vitest-angular-2.9.8.tgz#265a4580914b3eafbbc24c322663c7b9e89b1562"
-  integrity sha512-j6lLAvspnYagxkNmFDclZqTtwdv4uS+pwE8jK4n2gvt2Yx1PWCkFF7HnjrjUPQQSeR6EVtnAIlxgRpAQ84o/2w==
+"@analogjs/vitest-angular@^3.0.0":
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/@analogjs/vitest-angular/-/vitest-angular-3.0.0.tgz#01817768c1b1cc9b6e4c9c133acb6879691a39ac"
+  integrity sha512-IQ/8GAvQ0F2VTKIBqCnsUFoa6L3t9v6zcZ1rr+I8gN3/b+gHm7e4XGpQZzzHbpHY8NL2J9W46FZvEOT0dB49sg==
+  dependencies:
+    oxc-transform "^0.124.0"
 
 "@angular-devkit/architect@0.2203.0", "@angular-devkit/architect@>= 0.2200.0 < 0.2300.0":
   version "0.2203.0"
@@ -1143,7 +1145,7 @@
   dependencies:
     "@tybys/wasm-util" "^0.10.3"
 
-"@napi-rs/wasm-runtime@~1.2.7":
+"@napi-rs/wasm-runtime@^1.1.2", "@napi-rs/wasm-runtime@~1.2.7":
   version "1.2.7"
   resolved "https://registry.yarnpkg.com/@napi-rs/wasm-runtime/-/wasm-runtime-1.2.7.tgz#8af2f08d9c9ef4fbbee90060dc6b5c1ca19e4739"
   integrity sha512-zJccwplOAbgfZju95IUHazLnx9RAPtPN2YGJXI6UbrgeaR9QfPjGrQL6ERkSAtnVCA4Q+83ApGyaX5zdpCaKkQ==
@@ -1375,6 +1377,108 @@
   version "0.158.0"
   resolved "https://registry.yarnpkg.com/@oxc-project/types/-/types-0.158.0.tgz#b679b3726682a92c3a6c95d0d90d46654c0eaeb8"
   integrity sha512-xZ66qA4WmLbTLlxH3mqMd8f9UKbaOzOT0ATwFf4DH/14pMgpUrtqtjyYzOQmgfl2a0iRAAMbQ9G1th/67jRzGw==
+
+"@oxc-transform/binding-android-arm-eabi@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-android-arm-eabi/-/binding-android-arm-eabi-0.124.0.tgz#e04ca404d722322d710e3471443c0b81488623a9"
+  integrity sha512-A7r8E94VSRnWlsquGXaW2rmpVcruNOTE4a/7+NCVOtlRUlbmd37bOfv0T47MLIN378uES7yldftCwcVMBG39ig==
+
+"@oxc-transform/binding-android-arm64@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-android-arm64/-/binding-android-arm64-0.124.0.tgz#36e2f294ea245040fe3e16863ef860f398ad08fb"
+  integrity sha512-vfxxGti1ihWIOjgJOhS6HKIDqp7rszhmbTTgi81otUbJZ/1OWAMcKQyBvKb80hZabdvxU+dxzjGXottW2K/LMw==
+
+"@oxc-transform/binding-darwin-arm64@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-darwin-arm64/-/binding-darwin-arm64-0.124.0.tgz#cfcbd7e71bc44cd872b3be772bc4ccca3025b708"
+  integrity sha512-goa0sKt6dymRY9kUCA/EgXDJUQq0dj8Acedn7FkjV77RxYZjykexlAV+amM7FnuD3vGTiG5DfL3j4WKWFGnFKA==
+
+"@oxc-transform/binding-darwin-x64@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-darwin-x64/-/binding-darwin-x64-0.124.0.tgz#d6ba34bb0f2fbdb2fdf4b5fbe520d879cee71bd1"
+  integrity sha512-fNzAFPbPPZDtoXlVwfXWaqp75bPdsNNqbCTnBSsT8qssQoo3Wy8H0fF1U+ltv/9z/UxkGwKow3X4LUaWiHacfw==
+
+"@oxc-transform/binding-freebsd-x64@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-freebsd-x64/-/binding-freebsd-x64-0.124.0.tgz#eb0b984c65abe8c213d05b5b76572ed326cc97e0"
+  integrity sha512-GxMoOttUJBXjTYrpj0S24dpDSuTqUScgNmNHN9ICIh5uN4pTQ/2DI+tp8LX5170fZuvU2dpkZvhJT7hNthqWhA==
+
+"@oxc-transform/binding-linux-arm-gnueabihf@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-linux-arm-gnueabihf/-/binding-linux-arm-gnueabihf-0.124.0.tgz#8d71c944927dbbc3f97605a91ecc71236a2bc8a4"
+  integrity sha512-Tjhs7VKsFoyZ6+sYLJ4JeQuqxouTMTSdkxPeCPJuQ9TkAlA8Pz8JnlF3V0fxSLkQfz0lYSRvA6J9/RUO5r7+8Q==
+
+"@oxc-transform/binding-linux-arm-musleabihf@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-linux-arm-musleabihf/-/binding-linux-arm-musleabihf-0.124.0.tgz#cf08541642adeb3e53f4bcf75e44ece217265c42"
+  integrity sha512-3GFThaQKrokWlz5PxclCwuYmNJpiqJ8pECShmaUJ0ACQlzlvXmXLdWy7ImfygGeqKIWq0N7Ps/+fH4gIrsaVRg==
+
+"@oxc-transform/binding-linux-arm64-gnu@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-0.124.0.tgz#6070ac4fe1bd070ec1138dbc6c2dfb66e8b7f597"
+  integrity sha512-dY4cbuDbKPEpbxRe85imTO7pRba83z/sAmcYPUtb6ZvOEI4cEY8h0nMI5YRmeZMBF5xXQ1a95fyiDf35f63keQ==
+
+"@oxc-transform/binding-linux-arm64-musl@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-linux-arm64-musl/-/binding-linux-arm64-musl-0.124.0.tgz#9df5c1f7de034ad415e415fe6350cad54d542e3e"
+  integrity sha512-X5jBDOv7df39YNp9rq3oGo9SAWhtChJYxPnwHzm9FdvbQ6NmASxylipWXnKu6M025Dwpg/1bjiBbG9XuYhXBFA==
+
+"@oxc-transform/binding-linux-ppc64-gnu@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-linux-ppc64-gnu/-/binding-linux-ppc64-gnu-0.124.0.tgz#e72a04da40b58a1e1d920652e15f9f554122d0ad"
+  integrity sha512-e4oc7gBUPnroe+dhTT+mOtXkXcWkSZZojd4xDpMKAhy6hpKUVBotnudoEPIR7HAOXRmktlgx5ab2zSnYR2kydA==
+
+"@oxc-transform/binding-linux-riscv64-gnu@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-linux-riscv64-gnu/-/binding-linux-riscv64-gnu-0.124.0.tgz#561a879654fdb3b0b63b2c11a4d043cdad27bda7"
+  integrity sha512-t+WUSyPoq0kobE+AKVHOHQMdijjA8RxhDwYSVgPHAF5c4mPwkD9EtZj1FyBNtRYgRuPQq8dWHGnNZXyFouNJ5w==
+
+"@oxc-transform/binding-linux-riscv64-musl@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-linux-riscv64-musl/-/binding-linux-riscv64-musl-0.124.0.tgz#62906a3fac1b9e3c2e1d1bb0afaa5111ffd5e9e8"
+  integrity sha512-jNApR8gnWbR2zYM+a04jve2xa7qi25zYYb7feTrpV98J+YJaiPVJhzoXHxnKQGKSj7oMt6n6YK1QQVG+LlVpjw==
+
+"@oxc-transform/binding-linux-s390x-gnu@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-linux-s390x-gnu/-/binding-linux-s390x-gnu-0.124.0.tgz#17bbf6abf8fcc8a223bc934c8128353a6b0a973c"
+  integrity sha512-SxLmO/ycauLKadwP9dvRpt8qRKZKaQER1OnvC6eY8hKXiN0EF+pL5QaPIIje7PV8sieRrrOcrSeKFBv+C6t0Ug==
+
+"@oxc-transform/binding-linux-x64-gnu@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-linux-x64-gnu/-/binding-linux-x64-gnu-0.124.0.tgz#94c4a663f1d75aa1de9c6df3649a137fa6c916ad"
+  integrity sha512-TsPm58U1lq3rzhxegdMiy7ej0M3xKIxm+IHfgOg/n8g95fGT9D0E1sswTRBlAQtkXPnVfuqW8Hxf8t/4fCjqzw==
+
+"@oxc-transform/binding-linux-x64-musl@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-linux-x64-musl/-/binding-linux-x64-musl-0.124.0.tgz#37f9a7cf5ae091662c0b60dbb4345d142499b5d6"
+  integrity sha512-nRg8/cItmAlKZD+jE5YqwDdvZ0GkvJAMavBshm0awhDn5RURWE5317QwDOvR3bZviRInv62C3eYMZdk0O64zPw==
+
+"@oxc-transform/binding-openharmony-arm64@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-openharmony-arm64/-/binding-openharmony-arm64-0.124.0.tgz#c64a39cce94c8ca3c1d0b125bb1fa657ae594bb5"
+  integrity sha512-NBDXwqbaYvjRy0wslzP/2V4L59r930htq4merS3HHBKI994J36zPZF6732bw6CUfUnXObe0qfOWPMmH+8f3ktw==
+
+"@oxc-transform/binding-wasm32-wasi@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-wasm32-wasi/-/binding-wasm32-wasi-0.124.0.tgz#b2323135501543feeedf7a06a9df9aed1d252dbd"
+  integrity sha512-iK+9DYYI/eqEWAMZ40b2ip5OiMv/BSyR0jCc5rLE1PAVUFyFHglxLv8sInZqFnkWpnlvlfTZy71GNDn6fq+xFQ==
+  dependencies:
+    "@napi-rs/wasm-runtime" "^1.1.2"
+
+"@oxc-transform/binding-win32-arm64-msvc@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-0.124.0.tgz#a8ee0e628ce787ab5a7c7e4ddd01c67cf03d93e6"
+  integrity sha512-GffpZFW5mBAIxbFoNrGagNqloFU2gAM+wFEuzGsPu2CmcZqsbKzbf5ydU3sUlEt0kxXqW9IYsZhXsa2fnkzMpw==
+
+"@oxc-transform/binding-win32-ia32-msvc@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-win32-ia32-msvc/-/binding-win32-ia32-msvc-0.124.0.tgz#99409a27a1cfb5cac9a3aa3dc74b942a03b779da"
+  integrity sha512-S+GHzB7y62H0tZIMRC5NIuB247xb5DYhnha/KcIBCCmcxl8rg9bJOez5Kyfd2yfda2LjqPdrx6GalZmhj2wJgg==
+
+"@oxc-transform/binding-win32-x64-msvc@0.124.0":
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/@oxc-transform/binding-win32-x64-msvc/-/binding-win32-x64-msvc-0.124.0.tgz#19462fe118307f5c70da98e557bf69af7a4213b9"
+  integrity sha512-zRQMSYNrqUJfbAKOPhFFqo0aiAA850/ZVyrDIGbbbCaF499OwdK6Odt7TRsy97hgEW1w73gKO4KV6Y/HZV42Zg==
 
 "@parcel/watcher-android-arm64@2.6.0":
   version "2.6.0"
@@ -3162,6 +3266,32 @@ oxc-parser@^0.121.0:
     "@oxc-parser/binding-win32-arm64-msvc" "0.121.0"
     "@oxc-parser/binding-win32-ia32-msvc" "0.121.0"
     "@oxc-parser/binding-win32-x64-msvc" "0.121.0"
+
+oxc-transform@^0.124.0:
+  version "0.124.0"
+  resolved "https://registry.yarnpkg.com/oxc-transform/-/oxc-transform-0.124.0.tgz#cbad25d31a914a4c9ab9b4bc6616e07ca0c207a8"
+  integrity sha512-uxVsQFZAaMv4cL3ijc1tx0WczUoBJBbwIFbtTf2QOdRww1s12Ib8dGc5Og63Fh4tmHt9ajYu+9BjxCRSL0b9/g==
+  optionalDependencies:
+    "@oxc-transform/binding-android-arm-eabi" "0.124.0"
+    "@oxc-transform/binding-android-arm64" "0.124.0"
+    "@oxc-transform/binding-darwin-arm64" "0.124.0"
+    "@oxc-transform/binding-darwin-x64" "0.124.0"
+    "@oxc-transform/binding-freebsd-x64" "0.124.0"
+    "@oxc-transform/binding-linux-arm-gnueabihf" "0.124.0"
+    "@oxc-transform/binding-linux-arm-musleabihf" "0.124.0"
+    "@oxc-transform/binding-linux-arm64-gnu" "0.124.0"
+    "@oxc-transform/binding-linux-arm64-musl" "0.124.0"
+    "@oxc-transform/binding-linux-ppc64-gnu" "0.124.0"
+    "@oxc-transform/binding-linux-riscv64-gnu" "0.124.0"
+    "@oxc-transform/binding-linux-riscv64-musl" "0.124.0"
+    "@oxc-transform/binding-linux-s390x-gnu" "0.124.0"
+    "@oxc-transform/binding-linux-x64-gnu" "0.124.0"
+    "@oxc-transform/binding-linux-x64-musl" "0.124.0"
+    "@oxc-transform/binding-openharmony-arm64" "0.124.0"
+    "@oxc-transform/binding-wasm32-wasi" "0.124.0"
+    "@oxc-transform/binding-win32-arm64-msvc" "0.124.0"
+    "@oxc-transform/binding-win32-ia32-msvc" "0.124.0"
+    "@oxc-transform/binding-win32-x64-msvc" "0.124.0"
 
 p-limit@^3.0.2:
   version "3.1.0"
