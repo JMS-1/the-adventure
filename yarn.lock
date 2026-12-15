@@ -23,10 +23,10 @@
     rolldown "^1.3.1"
     tinyglobby "^0.2.15"
 
-"@analogjs/vitest-angular@^3.0.1":
-  version "3.0.1"
-  resolved "https://registry.yarnpkg.com/@analogjs/vitest-angular/-/vitest-angular-3.0.1.tgz#538e0275b20002690e15f3e5d4a4aebd28a830ce"
-  integrity sha512-w/gSgRc0U2MPkxZoKBMgdfFIr0jQrUscvNk0wNaJHqRCFqtxIQF0Knj/gMt8uSJow814DJrTXnE1EaCb4uGekQ==
+"@analogjs/vitest-angular@^3.1.0":
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/@analogjs/vitest-angular/-/vitest-angular-3.1.0.tgz#5013526a62029bcf4742bc1d439a3021979faf3b"
+  integrity sha512-yhaz139m1XxR86ru6leHIY+o2FVT27/vxP63UEMKhERt1QJCMcVE0up7eRKsqoiNv11NkzJ++ORzfFbtBKcR3Q==
   dependencies:
     oxc-transform "^0.124.0"
 
