@@ -10,10 +10,10 @@
     "@jridgewell/gen-mapping" "^0.3.5"
     "@jridgewell/trace-mapping" "^0.3.24"
 
-"@analogjs/vite-plugin-angular@^3.0.1":
-  version "3.0.1"
-  resolved "https://registry.yarnpkg.com/@analogjs/vite-plugin-angular/-/vite-plugin-angular-3.0.1.tgz#89e789e26050d186ce58366b412d0e62c234f3f1"
-  integrity sha512-1UzuPJYXxcOeENljFMzDnLHFuzZQL26BTfD674sNMqggZIxr9YZQjM4oJ3KxcGDj21h2DnitPFXIPlgqMvfBUQ==
+"@analogjs/vite-plugin-angular@^3.1.0":
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/@analogjs/vite-plugin-angular/-/vite-plugin-angular-3.1.0.tgz#040fa800a1bc9aeddb79dc92fa10f622baff1930"
+  integrity sha512-mX/IxHBlPq99Ophj6f0RgdkCLxgjCcjBftbd1QJOpw2Km8ka1RRw6VNSLacY61OvS1pORCfzgR2wUObysp2ong==
   dependencies:
     es-toolkit "^1.45.1"
     magic-string "^0.30.21"
