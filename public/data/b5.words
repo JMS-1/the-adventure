@@ -16,7 +16,7 @@
 #open      = (open+unlock)
 #close     = (close+lock)
 #eat	   = (eat)
-#drink     = (drink)
+#drink     = (drink+empty)
 #turn	   = (turn)
 #examine   = (carry+things+gadgets+stuff!)
 #time	   = (|what.time!,clock+time+late+date!)

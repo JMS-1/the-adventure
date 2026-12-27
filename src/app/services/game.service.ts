@@ -1,4 +1,4 @@
-import { inject, Injectable, OnDestroy } from '@angular/core';
+import { inject, Injectable, OnDestroy, signal } from '@angular/core';
 import { combineLatest, ReplaySubject, Subject, tap } from 'rxjs';
 import { Action } from '../actions';
 import { CommandService } from '../commands/command.service';
@@ -61,12 +61,18 @@ export class GameService implements OnDestroy {
   lastError = '';
 
   /** The current state of the game. */
-  player = new Player(
-    new Room('n/a', 'n/a'),
-    new Weight('(0,0,0)'),
-    new Time('(d0/0,h0/0,m0/1)'),
-    null!
+  readonly _player = signal(
+    new Player(
+      new Room('n/a', 'n/a'),
+      new Weight('(0,0,0)'),
+      new Time('(d0/0,h0/0,m0/1)'),
+      null!,
+    ),
   );
+
+  get player() {
+    return this._player();
+  }
 
   /** Create a new game - will hold references to all managers. */
   constructor() {
@@ -86,7 +92,7 @@ export class GameService implements OnDestroy {
 
           if (error) throw new Error(`parsing error: ${error}`);
         }),
-        tap(() => this.setup())
+        tap(() => this.setup()),
       )
       .subscribe({
         error: (e) => {
@@ -128,11 +134,13 @@ export class GameService implements OnDestroy {
       throw new Error(`initial room '${this.defaults.room}' not found`);
 
     /** Initialize the state of the game. */
-    this.player = new Player(
-      room,
-      new Weight(this.defaults.weight),
-      new Time(this.defaults.time),
-      this
+    this._player.set(
+      new Player(
+        room,
+        new Weight(this.defaults.weight),
+        new Time(this.defaults.time),
+        this,
+      ),
     );
 
     /** Just every game object. */
@@ -240,12 +248,15 @@ export class GameService implements OnDestroy {
     this._output$.next(['input', '\n>> ' + input + '\n']);
 
     /** Create a mapping of the input names of all visible objects to the entity names. */
-    const thingsAndPersons = this.player.entities.reduce((map, name) => {
-      for (const word of this.objects.entities[name].words)
-        map[word.toLowerCase()] = name;
+    const thingsAndPersons = this.player.entities.reduce(
+      (map, name) => {
+        for (const word of this.objects.entities[name].words)
+          map[word.toLowerCase()] = name;
 
-      return map;
-    }, {} as Record<string, string>);
+        return map;
+      },
+      {} as Record<string, string>,
+    );
 
     /** The current state. */
     const { room, dead } = this.player;
@@ -258,7 +269,7 @@ export class GameService implements OnDestroy {
         /** Check any command available from the input. */
         for (const [command, entity] of this.commands.analyseCommand(
           input,
-          thingsAndPersons
+          thingsAndPersons,
         )) {
           /** Command may be a well known short-cut. */
           const shortcut = this.defaults.keyMap[command];
@@ -378,7 +389,7 @@ export class GameService implements OnDestroy {
     const { player } = this;
 
     this.debug(
-      `view inventory ${JSON.stringify(Array.from(this.player.inventory))}`
+      `view inventory ${JSON.stringify(Array.from(this.player.inventory))}`,
     );
 
     for (const entity of player.inventory) player.print(entity);
@@ -399,7 +410,7 @@ export class GameService implements OnDestroy {
         ':' +
         `${`${minutes}`.padStart(2, '0')}` +
         ' ' +
-        this.getMessage(systemMessages.Clock2)
+        this.getMessage(systemMessages.Clock2),
     );
   }
 
@@ -476,7 +487,7 @@ export class GameService implements OnDestroy {
       if (!state) return false;
 
       /** Reload the state but do not start the game. */
-      this.player = Player.load(state, this);
+      this._player.set(Player.load(state, this));
 
       return true;
     } catch (e) {
@@ -537,7 +548,7 @@ export class GameService implements OnDestroy {
 
       /** Check for entities carried by this one. */
       sum.add(
-        this.calcWeight(this.player.carriedObjects.children(entity), ignore)
+        this.calcWeight(this.player.carriedObjects.children(entity), ignore),
       );
     }
 
