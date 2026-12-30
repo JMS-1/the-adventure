@@ -123,10 +123,10 @@ $weapon
 				)
 ;
 ; You killed Zack and will be killed some time later.
-; 
+;
 $killed
 	message = *
-	time	= +70:>>killed
+	time	= +120:>>killed
 	actions = start:start
 ;
 ; If you have some credits the ticket machine will sell
@@ -135,7 +135,7 @@ $killed
 $ticket Ticketmachine,Machine
 	message		= long
 	things		= ticket2
-	actions		= 
+	actions		=
 				(
 					insert_red:
 					(
@@ -161,7 +161,7 @@ $ticket Ticketmachine,Machine
 	#insgreen	= ticket insert_green
 	#insblue	= &$$things$noticket_blue
 	#insert		= (
-					if_nothas credits2 
+					if_nothas credits2
 					(
 						if_nothas credits1 &$$things$noticket,
 						if_has credits1 ticket insert_red
@@ -191,7 +191,7 @@ $ticket1 Ticket
 	#take	= ticket1 take
 	#dropt1	= if_has ticket1 !ticket1
 	#taket1	= if_nothas ticket1 <ticket1
-	#minbar	= if_position $$entrance$hangar 
+	#minbar	= if_position $$entrance$hangar
 			  (
 				if_state minbartimer * mordon minbar,
 				if_state minbartimer long &$$things$nominbar
@@ -224,7 +224,7 @@ $credits2 Money,Credit
 						message = paid,
 						carpet start,
 						blanket start,
-						remove			
+						remove
 					),
 					if_nothere blanket message = long
 				  )
@@ -276,14 +276,14 @@ $drink Drink,Glass,Fluid,Alcohol
 	weight	= (0,0,0)
 	actions	= drink:
 				(
-					if_state movie5 long movie5 done, 
+					if_state movie5 long movie5 done,
 					if_state movie5 carry
 					(
-						message = drinking, 
-						drinkdie start, 
+						message = drinking,
+						drinkdie start,
 						remove
 					),
-					if_state movie5 * 
+					if_state movie5 *
 					(
 						movie5 play,
 						if_has drink !drink
@@ -337,7 +337,7 @@ $eye Eye,Statue
 ;
 ; The parts for changing your outlook.
 ;
-$$macro triangle 
+$$macro triangle
 	message = long
 	weight	= (1,0,1)
 	#drop	= (
@@ -401,7 +401,7 @@ $mask Mask,GasMask
 	actions	= test:if_nothas mask >>gas
 ;
 ; Some keys
-; 
+;
 $$macro code
 	message = long
 	weight	= (0,0,1)
@@ -436,7 +436,7 @@ $link Link,Communicator,Phone,Handy
 ;
 ; This makes Lenier happy.
 ;
-$byce Motorbicycle,Bike,Motorbike 
+$byce Motorbicycle,Bike,Motorbike
 	message = long
 	weight	= (70,0,0)
 	#take	= (
@@ -506,7 +506,7 @@ $base Pyramid,Triangle,Base,Pile
 	#use	= base act
 ;
 ; For Down Below
-; 
+;
 $ltest
 	message	= false
 	actions	= test:
@@ -558,13 +558,13 @@ $light Light,Lamp
 	#on		= (
 				if_message longon &$$things$ison,
 				if_message carryon &$$things$ison,
-				if_message long message = longon, 
+				if_message long message = longon,
 				if_message carry message = carryon
 			  )
 	#off	= (
 				if_message long &$$things$isoff,
 				if_message carry &$$things$isoff,
-				if_message longon message = long, 
+				if_message longon message = long,
 				if_message carryon message = carry
 			  )
 $button Button
@@ -581,7 +581,7 @@ $book Book
 				if_nothere sheridan message = long,
 				if_here sheridan
 				(
-					if_state earth long 
+					if_state earth long
 					(
 						message = earth,
 						@message = long
@@ -653,8 +653,8 @@ $commander
 	things	= triangle3
 	#take	= @message = *
 	actions	= (
-				start:start, 
-				stop:stop, 
+				start:start,
+				stop:stop,
 				triangle:#!triangle3,
 				book:
 					(
