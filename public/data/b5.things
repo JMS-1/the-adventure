@@ -126,7 +126,7 @@ $weapon
 ;
 $killed
 	message = *
-	time	= +120:>>killed
+	time	= +70:>>killed
 	actions = start:start
 ;
 ; If you have some credits the ticket machine will sell
